@@ -32,7 +32,7 @@ $ rvm use ruby-2.4.1@webdev --create
 Clone the repository:
 
 ```
-$ git clone https://github.com/floriandejonckheere/webdev-project.git
+$ git clone https://github.com/RailsRoading/wissle.git
 ```
 
 Then install all dependencies:
