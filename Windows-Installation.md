@@ -1,6 +1,6 @@
 # Cygwin
 
-Install Cygwin and relevant packages:
+Download Cygwin, install it and then run the setup again from the command line to install all relevant packages:
 
 ```
 setup-x86_64.exe -q -P automake,bison,colorgcc,curl,gcc-g++,gcc-core,git,gnupg,libreadline7,libreadline-devel,libtool,libcrypt-devel,libffi-devel,libpq-devel,libiconv-devel,libyaml-devel,libyaml0_2,libsqlite3-devel,make,mingw64-i686-gcc-g++,nano,ncurses,openssh,openssl,openssl-devel,patch,postgres-devel,readline,unzip,zlib,zlib-devel,sqlite3,mingw64-x86_64-gcc
