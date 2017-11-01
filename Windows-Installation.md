@@ -11,6 +11,7 @@ setup-x86_64.exe -q -P automake,bison,colorgcc,curl,gcc-g++,gcc-core,git,gnupg,l
 Start a Cygwin shell and install RVM:
 
 ```
+$ curl https://keybase.io/mpapis/pgp_keys.asc | gpg --import
 $ curl -sSL https://get.rvm.io | bash -s stable
 ```
 
